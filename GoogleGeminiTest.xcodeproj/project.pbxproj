@@ -1,0 +1,283 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		3FD4A9382FCDD88B0079A8AC /* GoogleGeminiTestApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FD4A9372FCDD88B0079A8AC /* GoogleGeminiTestApp.swift */; };
+		3FD4A93A2FCDD88B0079A8AC /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3FD4A9392FCDD88B0079A8AC /* Assets.xcassets */; };
+		3FD4A93D2FCDD88B0079A8AC /* House.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FD4A93C2FCDD88B0079A8AC /* House.swift */; };
+		3FD4A9402FCDD88B0079A8AC /* HouseListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FD4A93F2FCDD88B0079A8AC /* HouseListViewModel.swift */; };
+		3FD4A9432FCDD88B0079A8AC /* HousesListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FD4A9422FCDD88B0079A8AC /* HousesListView.swift */; };
+		3FD4A9452FCDD88B0079A8AC /* HouseItemView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FD4A9442FCDD88B0079A8AC /* HouseItemView.swift */; };
+		3FD4A9472FCDD88B0079A8AC /* RELEASE.md in Resources */ = {isa = PBXBuildFile; fileRef = 3FD4A9462FCDD88B0079A8AC /* RELEASE.md */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		3FD4A9342FCDD88B0079A8AC /* GoogleGeminiTest.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GoogleGeminiTest.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3FD4A9372FCDD88B0079A8AC /* GoogleGeminiTestApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoogleGeminiTestApp.swift; sourceTree = "<group>"; };
+		3FD4A9392FCDD88B0079A8AC /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		3FD4A93C2FCDD88B0079A8AC /* House.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = House.swift; sourceTree = "<group>"; };
+		3FD4A93F2FCDD88B0079A8AC /* HouseListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HouseListViewModel.swift; sourceTree = "<group>"; };
+		3FD4A9422FCDD88B0079A8AC /* HousesListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HousesListView.swift; sourceTree = "<group>"; };
+		3FD4A9442FCDD88B0079A8AC /* HouseItemView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HouseItemView.swift; sourceTree = "<group>"; };
+		3FD4A9462FCDD88B0079A8AC /* RELEASE.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = RELEASE.md; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		3FD4A9312FCDD88B0079A8AC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		3FD4A92B2FCDD88B0079A8AC = {
+			isa = PBXGroup;
+			children = (
+				3FD4A9362FCDD88B0079A8AC /* GoogleGeminiTest */,
+				3FD4A9352FCDD88B0079A8AC /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		3FD4A9352FCDD88B0079A8AC /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				3FD4A9342FCDD88B0079A8AC /* GoogleGeminiTest.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		3FD4A9362FCDD88B0079A8AC /* GoogleGeminiTest */ = {
+			isa = PBXGroup;
+			children = (
+				3FD4A9372FCDD88B0079A8AC /* GoogleGeminiTestApp.swift */,
+				3FD4A9392FCDD88B0079A8AC /* Assets.xcassets */,
+				3FD4A9462FCDD88B0079A8AC /* RELEASE.md */,
+				3FD4A93B2FCDD88B0079A8AC /* Model */,
+				3FD4A93E2FCDD88B0079A8AC /* ViewModels */,
+				3FD4A9412FCDD88B0079A8AC /* Views */,
+			);
+			path = GoogleGeminiTest;
+			sourceTree = "<group>";
+		};
+		3FD4A93B2FCDD88B0079A8AC /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				3FD4A93C2FCDD88B0079A8AC /* House.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		3FD4A93E2FCDD88B0079A8AC /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				3FD4A93F2FCDD88B0079A8AC /* HouseListViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		3FD4A9412FCDD88B0079A8AC /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				3FD4A9422FCDD88B0079A8AC /* HousesListView.swift */,
+				3FD4A9442FCDD88B0079A8AC /* HouseItemView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3FD4A9332FCDD88B0079A8AC /* GoogleGeminiTest */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3FD4A9482FCDD88B0079A8AC /* Build configuration list for PBXNativeTarget "GoogleGeminiTest" */;
+			buildPhases = (
+				3FD4A9302FCDD88B0079A8AC /* Sources */,
+				3FD4A9312FCDD88B0079A8AC /* Frameworks */,
+				3FD4A9322FCDD88B0079A8AC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GoogleGeminiTest;
+			packageProductDependencies = (
+			);
+			productName = GoogleGeminiTest;
+			productReference = 3FD4A9342FCDD88B0079A8AC /* GoogleGeminiTest.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		3FD4A92C2FCDD88B0079A8AC /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2640;
+				LastUpgradeCheck = 2640;
+				TargetAttributes = {
+					3FD4A9332FCDD88B0079A8AC = {
+						CreatedOnToolsVersion = 26.4.1;
+					};
+				};
+			};
+			buildConfigurationList = 3FD4A92F2FCDD88B0079A8AC /* Build configuration list for PBXProject "GoogleGeminiTest" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 3FD4A92B2FCDD88B0079A8AC;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 3FD4A9352FCDD88B0079A8AC /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				3FD4A9332FCDD88B0079A8AC /* GoogleGeminiTest */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3FD4A9322FCDD88B0079A8AC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3FD4A9472FCDD88B0079A8AC /* RELEASE.md in Resources */,
+				3FD4A93A2FCDD88B0079A8AC /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3FD4A9302FCDD88B0079A8AC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3FD4A9452FCDD88B0079A8AC /* HouseItemView.swift in Sources */,
+				3FD4A93D2FCDD88B0079A8AC /* House.swift in Sources */,
+				3FD4A9432FCDD88B0079A8AC /* HousesListView.swift in Sources */,
+				3FD4A9402FCDD88B0079A8AC /* HouseListViewModel.swift in Sources */,
+				3FD4A9382FCDD88B0079A8AC /* GoogleGeminiTestApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		3FD4A92D2FCDD88B0079A8AC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COPY_PHASE_STRIP = NO;
+			};
+			name = Debug;
+		};
+		3FD4A92E2FCDD88B0079A8AC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COPY_PHASE_STRIP = YES;
+			};
+			name = Release;
+		};
+		3FD4A9492FCDD88B0079A8AC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 4UG443984D;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ca.on.lcs.GoogleGeminiTest;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		3FD4A94A2FCDD88B0079A8AC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 4UG443984D;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ca.on.lcs.GoogleGeminiTest;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3FD4A92F2FCDD88B0079A8AC /* Build configuration list for PBXProject "GoogleGeminiTest" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3FD4A92D2FCDD88B0079A8AC /* Debug */,
+				3FD4A92E2FCDD88B0079A8AC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3FD4A9482FCDD88B0079A8AC /* Build configuration list for PBXNativeTarget "GoogleGeminiTest" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3FD4A9492FCDD88B0079A8AC /* Debug */,
+				3FD4A94A2FCDD88B0079A8AC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 3FD4A92C2FCDD88B0079A8AC /* Project object */;
+}
